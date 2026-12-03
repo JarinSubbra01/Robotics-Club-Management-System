@@ -24,6 +24,7 @@ CREATE TABLE Users (
 
     -- Full name of the user
     full_name NVARCHAR(100) NOT NULL,
+
     -- Student information
     student_id VARCHAR(50),
     department NVARCHAR(100),
